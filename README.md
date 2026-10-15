@@ -1,55 +1,39 @@
 # Joel Obinna-Eze
 
-### ECE @ UCalgary | embedded systems, FPGA/RTL, and data systems
+**Electrical & Computer Engineering @ UCalgary** · FPGA/RTL · Embedded systems · AI-assisted engineering tools
 
-I build across the hardware/software boundary: from byte-level protocols and digital design tooling to reliable data infrastructure.
+I build systems across the hardware/software boundary, from RTL running on physical hardware to tools that make simulation, debugging, and engineering data more reliable.
 
-[LinkedIn](https://www.linkedin.com/in/joel-obinna-eze-5a1a262a2) · [Repositories](https://github.com/JoelObinnaEze?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/joel-obinna-eze/) · [All repositories](https://github.com/JoelObinnaEze?tab=repositories)
 
-## Featured projects
+## Selected projects
+
+### [RTL Detective](https://github.com/JoelObinnaEze/rtl-detective)
+
+An evidence-first RTL debugging agent. It compiles SystemVerilog with Verilator, detects cycle-level mismatches against executable reference models, uses NVIDIA Nemotron for bounded investigation and repair, then independently reruns the reproducer and locked regression suite.
+
+`Python` · `FastAPI` · `SystemVerilog` · `Verilator` · `NVIDIA Nemotron`
+
+[Live demo](https://rtl-detective.onrender.com) · [Repository](https://github.com/JoelObinnaEze/rtl-detective)
 
 ### [FPGA 2D Graphics Accelerator](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator)
 
-`SystemVerilog` `FPGA` `SDRAM` `SPI` `RP2040` `DVI`
+A hardware-validated SystemVerilog graphics pipeline for a Tang Nano 20K with an RP2040 host. It renders autonomous Pong through a double-buffered SDRAM framebuffer to 640 × 480 DVI-compatible video. The final implementation closes timing at 162 MHz and is covered by 22 self-checking RTL and C tests.
 
-Hardware-validated 2D graphics accelerator on a Tang Nano 20K with an RP2040 host. It renders autonomous Pong into a double-buffered RGB565 SDRAM framebuffer and produces 640 × 480 DVI-compatible video. The design includes CRC-protected command transport, burst scanout, clock-domain crossing, timing closure at 162 MHz, and 22 self-checking RTL/C tests. [Watch the hardware demo.](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator/blob/main/media/pong-demo.mp4)
+`SystemVerilog` · `FPGA` · `SDRAM` · `RP2040` · `SPI` · `DVI`
 
-### [Embedded Telemetry Link](https://github.com/JoelObinnaEze/embedded-telemetry-link)
+[Hardware demo](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator/blob/main/media/pong-demo.mp4) · [Measured results](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator#measured-implementation-results)
 
-`C11` `CMake` `CRC` `Streaming protocols`
+## More engineering work
 
-Heap-free telemetry framing for UART-like links, with byte stuffing, CRC-16 validation, defensive parsing, and recovery after fragmented or corrupted input. The core is hardware-independent and tested through a warning-clean CI build.
+| Project | Engineering evidence |
+|---|---|
+| [RTL Impact Explorer](https://github.com/JoelObinnaEze/rtl-impact-explorer) | Traces signal drivers and loads across elaborated SystemVerilog designs using Verilator JSON and exports a self-contained interactive report. |
+| [Embedded Telemetry Link](https://github.com/JoelObinnaEze/embedded-telemetry-link) | Implements heap-free C11 framing, CRC-16 validation, defensive parsing, and recovery after fragmented or corrupted input. |
+| [AESO Generation Data Pipeline](https://github.com/JoelObinnaEze/aeso-generation-pipeline) | Provides replay-safe Python/DuckDB ingestion with deterministic quarantine and provenance, verified on 165,168 observations across 230 assets. |
 
-### [RTL Impact Explorer](https://github.com/JoelObinnaEze/rtl-impact-explorer)
+## Technical focus
 
-`Python` `SystemVerilog` `Verilator` `Static analysis`
-
-Traces signal drivers and loads across elaborated SystemVerilog designs. It reconstructs cross-module dependencies from Verilator JSON and exports a self-contained, keyboard-accessible browser report with source navigation.
-
-### [AESO Generation Data Pipeline](https://github.com/JoelObinnaEze/aeso-generation-pipeline)
-
-`Python` `DuckDB` `SQL` `Data quality`
-
-Turns AESO hourly generation archives into validated, queryable tables with deterministic quarantine, file-level provenance, schema-version tracking, and replay-safe ingestion. Verified against a full month containing 165,168 observations across 230 assets.
-
-## How I think about systems
-
-```text
-Hardware / Sensors
-        ↓
-Embedded Firmware
-        ↓
-Control + Telemetry
-        ↓
-Engineering Data Systems
-        ↓
-Analysis + Visualization
-```
-
-I am most interested in work where electrical hardware, firmware, software, and data have to operate as one system.
-
-## Working with
-
-- **Embedded and digital:** C, C++, SystemVerilog, STM32, FreeRTOS, UART, SPI
-- **Software and data:** Python, SQL, DuckDB, PostgreSQL
-- **Engineering workflow:** Git, CMake, automated tests, CI, synthesis, timing analysis
+- **RTL and FPGA:** SystemVerilog, Verilator, SDRAM, CDC, synthesis, place-and-route, timing analysis
+- **Embedded:** C, C++, STM32, RP2040, FreeRTOS, SPI, UART
+- **Software and data:** Python, FastAPI, SQL, DuckDB, PostgreSQL, pytest, CI
