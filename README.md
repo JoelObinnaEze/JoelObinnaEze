@@ -38,6 +38,12 @@ A collaborative wireline validation platform combining a pipelined Ibex RV32 pro
 
 `SystemVerilog` · `RISC-V` · `C/C++` · `FPGA` · `INT8` · `SPICE` · `CUDA`
 
+### FluxDMA — High-Speed FPGA Data Acquisition & PCIe Accelerator *(Planned)*
+
+A proposed CoaXPress frame grabber that would buffer camera data in DDR4 and stream it to a Linux host over PCIe using scatter-gather DMA and a custom Linux driver.
+
+`FPGA` · `PCIe` · `DMA` · `DDR4` · `Linux`
+
 ## More engineering work
 
 | Project | Engineering evidence |
