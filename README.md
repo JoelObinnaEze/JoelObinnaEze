@@ -8,6 +8,14 @@ I build systems across the hardware/software boundary, from RTL running on physi
 
 ## Selected projects
 
+### [SiliconLM](https://github.com/JoelObinnaEze/siliconlm)
+
+A compiler that turns trained transformer weights into fixed SystemVerilog arithmetic. The D32 model runs on a Tang Nano 20K with zero learned-parameter memory reads. All 4,770 matched FPGA benchmark requests agreed with the integer reference, and three routed SKY130 projection kernels passed DRC and LVS.
+
+`Python` · `SystemVerilog` · `FPGA` · `Verilator` · `OpenROAD` · `SKY130`
+
+[Board demo](https://github.com/JoelObinnaEze/siliconlm/blob/main/results/v2/respecialization.gif) · [Research report](https://github.com/JoelObinnaEze/siliconlm/blob/main/docs/research_report.md)
+
 ### [RTL Detective](https://github.com/JoelObinnaEze/rtl-detective)
 
 An evidence-first RTL debugging agent. It compiles SystemVerilog with Verilator, detects cycle-level mismatches against executable reference models, uses NVIDIA Nemotron for bounded investigation and repair, then independently reruns the reproducer and locked regression suite.
