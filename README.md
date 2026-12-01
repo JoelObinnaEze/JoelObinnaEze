@@ -30,7 +30,7 @@ Uses Verilator and executable reference models to find cycle-level RTL failures.
 
 [Live demo](https://rtl-detective.onrender.com) · [Evaluation](https://github.com/JoelObinnaEze/rtl-detective/blob/main/docs/EVALUATION.md)
 
-### [Rasterion — FPGA 2D Graphics Accelerator](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator)
+### [Rasterion — FPGA 2D Graphics Accelerator](https://github.com/JoelObinnaEze/rasterion)
 
 Runs autonomous Pong on a Tang Nano 20K and RP2040, with a double-buffered SDRAM framebuffer and 640 × 480 DVI-compatible output. The FPGA memory controller closes timing at 162 MHz, and the project has 22 self-checking RTL and C tests.
 
@@ -38,7 +38,7 @@ Runs autonomous Pong on a Tang Nano 20K and RP2040, with a double-buffered SDRAM
 
 `SystemVerilog` · `FPGA` · `SDRAM` · `RP2040` · `SPI` · `DVI`
 
-[Hardware demo](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator/blob/main/media/pong-demo.mp4) · [Measured results](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator#measured-implementation-results)
+[Hardware demo](https://github.com/JoelObinnaEze/rasterion/blob/main/media/pong-demo.mp4) · [Measured results](https://github.com/JoelObinnaEze/rasterion#measured-implementation-results)
 
 ### LinkForge — Wireline Link Validation SoC *(In progress)*
 
