@@ -14,8 +14,6 @@ I’m the Technical Coordinator for NSBE UCalgary and contribute to avionics wit
 
 Compiles trained transformer weights into fixed SystemVerilog arithmetic. All 4,770 benchmark requests matched the integer reference on a Tang Nano 20K, and three routed SKY130 projection kernels passed DRC and LVS.
 
-*Next step — Scale to larger models and evaluate mixed-precision arithmetic.*
-
 `SystemVerilog` · `Python` · `Verilator` · `OpenROAD` · `SKY130`
 
 [Board demo](https://github.com/JoelObinnaEze/siliconlm/blob/main/results/v2/respecialization.gif) · [Research report](https://github.com/JoelObinnaEze/siliconlm/blob/main/docs/research_report.md)
@@ -23,8 +21,6 @@ Compiles trained transformer weights into fixed SystemVerilog arithmetic. All 4,
 ### [RTL Detective — SystemVerilog Debugging and Verification](https://github.com/JoelObinnaEze/rtl-detective)
 
 Uses Verilator and executable reference models to find cycle-level RTL failures. NVIDIA Nemotron proposes a fix, and the tool independently replays the failure case and runs a locked regression suite. All 10 FIFO and arbiter benchmark cases produced their expected outcomes.
-
-*Next step — Reuse the regression tooling across my hardware projects.*
 
 `SystemVerilog` · `Verilator` · `Python` · `NVIDIA Nemotron`
 
@@ -34,8 +30,6 @@ Uses Verilator and executable reference models to find cycle-level RTL failures.
 
 Runs autonomous Pong on a Tang Nano 20K and RP2040, with a double-buffered SDRAM framebuffer and 640 × 480 DVI-compatible output. The FPGA memory controller closes timing at 162 MHz, and the project has 22 self-checking RTL and C tests.
 
-*Next step — Add hardware triangle rasterization as the first stage of a 3D pipeline.*
-
 `SystemVerilog` · `FPGA` · `SDRAM` · `RP2040` · `SPI` · `DVI`
 
 [Hardware demo](https://github.com/JoelObinnaEze/rasterion/blob/main/media/pong-demo.mp4) · [Measured results](https://github.com/JoelObinnaEze/rasterion#measured-implementation-results)
@@ -43,8 +37,6 @@ Runs autonomous Pong on a Tang Nano 20K and RP2040, with a double-buffered SDRAM
 ### LinkForge — Wireline Link Validation SoC *(In progress)*
 
 A team project to measure timing and voltage margin on a 1 Mb/s wireline link and test whether different equalizer presets recover a failing channel. I lead FPGA/SoC integration, Ibex RV32 firmware, and verification, and support receiver PCB and INT8 accelerator development.
-
-*Next step — Bring up the physical bench and verify preset recovery before evaluating INT8 ranking.*
 
 `SystemVerilog` · `RISC-V` · `C/C++` · `FPGA` · `SPICE` · `INT8`
 
