@@ -24,13 +24,19 @@ An evidence-first RTL debugging agent. It compiles SystemVerilog with Verilator,
 
 [Live demo](https://rtl-detective.onrender.com) · [Repository](https://github.com/JoelObinnaEze/rtl-detective)
 
-### [FPGA 2D Graphics Accelerator](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator)
+### [PixelForge — FPGA 2D Graphics Accelerator](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator)
 
 A hardware-validated SystemVerilog graphics pipeline for a Tang Nano 20K with an RP2040 host. It renders autonomous Pong through a double-buffered SDRAM framebuffer to 640 × 480 DVI-compatible video. The final implementation closes timing at 162 MHz and is covered by 22 self-checking RTL and C tests.
 
 `SystemVerilog` · `FPGA` · `SDRAM` · `RP2040` · `SPI` · `DVI`
 
 [Hardware demo](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator/blob/main/media/pong-demo.mp4) · [Measured results](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator#measured-implementation-results)
+
+### LinkForge — Intelligent Wireline Link Validation SoC *(In progress)*
+
+A collaborative wireline validation platform combining a pipelined Ibex RV32 processor, FPGA-based PRBS pattern generation and 9 × 9 phase-voltage margining, programmable analog equalization, and INT8 inference for preset selection. I lead FPGA/SoC development, bare-metal firmware and system integration, while supporting the receiver PCB and neural accelerator development.
+
+`SystemVerilog` · `RISC-V` · `C/C++` · `FPGA` · `INT8` · `SPICE` · `CUDA`
 
 ## More engineering work
 
