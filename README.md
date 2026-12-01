@@ -24,7 +24,7 @@ An evidence-first RTL debugging agent. It compiles SystemVerilog with Verilator,
 
 [Live demo](https://rtl-detective.onrender.com) · [Repository](https://github.com/JoelObinnaEze/rtl-detective)
 
-### [PixelForge — FPGA 2D Graphics Accelerator](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator)
+### [Rasterion — FPGA 2D Graphics Accelerator](https://github.com/JoelObinnaEze/fpga-2d-graphics-accelerator)
 
 A hardware-validated SystemVerilog graphics pipeline for a Tang Nano 20K with an RP2040 host. It renders autonomous Pong through a double-buffered SDRAM framebuffer to 640 × 480 DVI-compatible video. The final implementation closes timing at 162 MHz and is covered by 22 self-checking RTL and C tests.
 
