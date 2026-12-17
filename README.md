@@ -8,4 +8,4 @@ I build FPGA systems, write embedded firmware, and develop tools to verify RTL. 
 
 - [SiliconLM](https://github.com/JoelObinnaEze/siliconlm) — Compiles trained transformer weights into FPGA logic.
 - [Rasterion](https://github.com/JoelObinnaEze/rasterion) — Renders depth-tested 3D meshes at about 60 FPS on a Tang Nano 20K.
-- [RTL Detective](https://github.com/JoelObinnaEze/rtl-detective) — Reproduces cycle-level RTL bugs and checks proposed fixes with Verilator.
+- [RTL Investigator](https://github.com/JoelObinnaEze/rtl-detective) — Reproduces cycle-level RTL bugs and checks proposed fixes with Verilator.
